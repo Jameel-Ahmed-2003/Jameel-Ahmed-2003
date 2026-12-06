@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="NewLinkedinBanner.png" alt="J Jameel Ahmed — Oracle Integration Cloud Developer" width="100%" />
+</div>
+
+<div align="center">
 
 # J Jameel Ahmed
 
